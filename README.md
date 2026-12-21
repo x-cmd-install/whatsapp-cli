@@ -14,15 +14,15 @@ x install whatsapp-cli
 
 ## Code insight
 
-Total: **3,670** lines of code across **30** files in the top 5 languages.
+Total: **3,489** lines of code across **24** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 2,900 | 157 | 438 | 17 |
-| Css | 507 | 44 | 80 | 2 |
-| JavaScript | 146 | 14 | 20 | 1 |
-| Html | 117 | 0 | 11 | 1 |
-| Markdown | 0 | 1,234 | 517 | 9 |
+| JavaScript | 210 | 14 | 26 | 2 |
+| Css | 208 | 2 | 21 | 2 |
+| Html | 121 | 0 | 5 | 1 |
+| Json | 50 | 0 | 0 | 2 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **3,670** lines of code across **30** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.3.3` (2026-04-11)
-- **Last commit**: 2026-08-08
+- **Last commit**: 2026-12-20
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 213 · **Forks**: 31 · **Open issues**: 15 · **Contributors**: 7
+- **Stars**: 214 · **Forks**: 31 · **Open issues**: 15 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 7 · **Open PRs**: 0 · **Closed issues**: 15 · **Open issues**: 0 · **Commits**: 32
+- **Releases**: 7 · **Merged PRs**: 7 · **Open PRs**: 0 · **Closed issues**: 15 · **Open issues**: 0 · **Commits**: 33
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 0 | 3 | 0 | 1 | 0 | 6 |
-| 360d | 2025-12-25 | 1 | 7 | 0 | 12 | 0 | 12 |
-| last720d | 2024-12-30 | 7 | 7 | 0 | 15 | 0 | 32 |
+| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-22 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last180d | 2026-06-24 | 0 | 3 | 0 | 1 | 0 | 7 |
+| 360d | 2025-12-26 | 1 | 7 | 0 | 12 | 0 | 13 |
+| last720d | 2024-12-31 | 7 | 7 | 0 | 15 | 0 | 33 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for whatsapp-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T06:06:01Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:39:56Z._
