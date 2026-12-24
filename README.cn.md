@@ -14,11 +14,11 @@ x install whatsapp-cli
 
 ## 代码洞察
 
-合计: **3,489** 行代码（覆盖前 5 种语言、共 **24** 个文件）。
+合计: **3,532** 行代码（覆盖前 5 种语言、共 **27** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 2,900 | 157 | 438 | 17 |
+| Go | 2,943 | 158 | 450 | 20 |
 | JavaScript | 210 | 14 | 26 | 2 |
 | Css | 208 | 2 | 21 | 2 |
 | Html | 121 | 0 | 5 | 1 |
@@ -32,51 +32,51 @@ x install whatsapp-cli
 
 ## 发布
 
-- **最新版本**: `v1.3.3` (2026-04-11)
-- **最近提交**: 2026-12-20
+- **最新版本**: `v1.3.4` (2026-12-23)
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 18 个
 
 ## 流行度
 
-- **Star**: 214 · **Fork**: 31 · **开放 issue**: 15 · **贡献者**: 7
+- **Star**: 213 · **Fork**: 31 · **开放 issue**: 15 · **贡献者**: 7
 
 ## 累计统计
 
-- **发布数**: 7 · **已合并 PR**: 7 · **开放 PR**: 0 · **已关闭 issue**: 15 · **开放 issue**: 0 · **提交数**: 33
+- **发布数**: 8 · **已合并 PR**: 7 · **开放 PR**: 0 · **已关闭 issue**: 15 · **开放 issue**: 0 · **提交数**: 34
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last180d | 2026-06-26 | 0 | 3 | 0 | 1 | 0 | 7 |
-| 360d | 2025-12-28 | 1 | 7 | 0 | 12 | 0 | 13 |
-| last720d | 2025-01-02 | 7 | 7 | 0 | 15 | 0 | 33 |
+| 30d | 2026-11-24 | 1 | 0 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-25 | 1 | 0 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-25 | 1 | 0 | 0 | 0 | 0 | 2 |
+| last180d | 2026-06-27 | 1 | 3 | 0 | 1 | 0 | 8 |
+| 360d | 2025-12-29 | 2 | 7 | 0 | 12 | 0 | 14 |
+| last720d | 2025-01-03 | 8 | 7 | 0 | 15 | 0 | 34 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/checksums.txt) | 492 B | `other` |
-| [checksums.txt.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/checksums.txt.pem) | 3.2 KiB | `other` |
-| [checksums.txt.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/checksums.txt.sig) | 96 B | `other` |
-| [whatsapp-cli-darwin-amd64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/whatsapp-cli-darwin-amd64.tar.gz) | 12.2 MiB | `native/darwin/x64` |
-| [whatsapp-cli-darwin-amd64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/whatsapp-cli-darwin-amd64.tar.gz.pem) | 3.2 KiB | `native/darwin/x64` |
-| [whatsapp-cli-darwin-amd64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/whatsapp-cli-darwin-amd64.tar.gz.sig) | 96 B | `native/darwin/x64` |
-| [whatsapp-cli-darwin-arm64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/whatsapp-cli-darwin-arm64.tar.gz) | 11.2 MiB | `native/darwin/arm64` |
-| [whatsapp-cli-darwin-arm64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/whatsapp-cli-darwin-arm64.tar.gz.pem) | 3.2 KiB | `native/darwin/arm64` |
-| [whatsapp-cli-darwin-arm64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/whatsapp-cli-darwin-arm64.tar.gz.sig) | 96 B | `native/darwin/arm64` |
-| [whatsapp-cli-linux-amd64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/whatsapp-cli-linux-amd64.tar.gz) | 11.3 MiB | `native/linux/x64` |
-| [whatsapp-cli-linux-amd64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/whatsapp-cli-linux-amd64.tar.gz.pem) | 3.2 KiB | `native/linux/x64` |
-| [whatsapp-cli-linux-amd64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/whatsapp-cli-linux-amd64.tar.gz.sig) | 96 B | `native/linux/x64` |
-| [whatsapp-cli-linux-arm64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/whatsapp-cli-linux-arm64.tar.gz) | 10.6 MiB | `native/linux/arm64` |
-| [whatsapp-cli-linux-arm64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/whatsapp-cli-linux-arm64.tar.gz.pem) | 3.2 KiB | `native/linux/arm64` |
-| [whatsapp-cli-linux-arm64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/whatsapp-cli-linux-arm64.tar.gz.sig) | 96 B | `native/linux/arm64` |
-| [whatsapp-cli-windows-amd64.zip](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/whatsapp-cli-windows-amd64.zip) | 11.6 MiB | `native/win/x64` |
-| [whatsapp-cli-windows-amd64.zip.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/whatsapp-cli-windows-amd64.zip.pem) | 3.2 KiB | `native/win/x64` |
-| [whatsapp-cli-windows-amd64.zip.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.3/whatsapp-cli-windows-amd64.zip.sig) | 96 B | `native/win/x64` |
+| [checksums.txt](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/checksums.txt) | 492 B | `other` |
+| [checksums.txt.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/checksums.txt.pem) | 3.2 KiB | `other` |
+| [checksums.txt.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/checksums.txt.sig) | 96 B | `other` |
+| [whatsapp-cli-darwin-amd64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-darwin-amd64.tar.gz) | 12.5 MiB | `native/darwin/x64` |
+| [whatsapp-cli-darwin-amd64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-darwin-amd64.tar.gz.pem) | 3.2 KiB | `native/darwin/x64` |
+| [whatsapp-cli-darwin-amd64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-darwin-amd64.tar.gz.sig) | 96 B | `native/darwin/x64` |
+| [whatsapp-cli-darwin-arm64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-darwin-arm64.tar.gz) | 11.6 MiB | `native/darwin/arm64` |
+| [whatsapp-cli-darwin-arm64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-darwin-arm64.tar.gz.pem) | 3.2 KiB | `native/darwin/arm64` |
+| [whatsapp-cli-darwin-arm64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-darwin-arm64.tar.gz.sig) | 96 B | `native/darwin/arm64` |
+| [whatsapp-cli-linux-amd64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-linux-amd64.tar.gz) | 11.5 MiB | `native/linux/x64` |
+| [whatsapp-cli-linux-amd64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-linux-amd64.tar.gz.pem) | 3.2 KiB | `native/linux/x64` |
+| [whatsapp-cli-linux-amd64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-linux-amd64.tar.gz.sig) | 96 B | `native/linux/x64` |
+| [whatsapp-cli-linux-arm64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-linux-arm64.tar.gz) | 10.8 MiB | `native/linux/arm64` |
+| [whatsapp-cli-linux-arm64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-linux-arm64.tar.gz.pem) | 3.2 KiB | `native/linux/arm64` |
+| [whatsapp-cli-linux-arm64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-linux-arm64.tar.gz.sig) | 96 B | `native/linux/arm64` |
+| [whatsapp-cli-windows-amd64.zip](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-windows-amd64.zip) | 36.2 MiB | `native/win/x64` |
+| [whatsapp-cli-windows-amd64.zip.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-windows-amd64.zip.pem) | 3.2 KiB | `native/win/x64` |
+| [whatsapp-cli-windows-amd64.zip.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-windows-amd64.zip.sig) | 96 B | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -87,4 +87,4 @@ whatsapp-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:43:40Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T07:11:21Z._
