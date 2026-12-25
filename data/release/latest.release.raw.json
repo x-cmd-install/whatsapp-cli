@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 492,
       "digest": "sha256:0ce793031abe62d3788113316f27fb13a216f6927d45fe71bbd4d6025dd610a9",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-23T12:35:23Z",
       "updated_at": "2026-12-23T12:35:23Z",
       "browser_download_url": "https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/checksums.txt"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 12130279,
       "digest": "sha256:62487b9d58cdbd4a07b64daf35f66d0c9f22a9ce4f26a52920e887fe1fcbc98a",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-23T12:35:21Z",
       "updated_at": "2026-12-23T12:35:22Z",
       "browser_download_url": "https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-darwin-arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 12111031,
       "digest": "sha256:1dd5e54490d849a3d24cbf9050a7c904b4e12c3c1cb2b088c713fbaa2917b748",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-23T12:35:21Z",
       "updated_at": "2026-12-23T12:35:22Z",
       "browser_download_url": "https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-linux-amd64.tar.gz"
