@@ -48,12 +48,12 @@ Total: **3,532** lines of code across **27** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 0 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-26 | 1 | 0 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-26 | 1 | 0 | 0 | 0 | 0 | 2 |
-| last180d | 2026-06-28 | 1 | 3 | 0 | 1 | 0 | 8 |
-| 360d | 2025-12-30 | 2 | 7 | 0 | 12 | 0 | 14 |
-| last720d | 2025-01-04 | 8 | 7 | 0 | 15 | 0 | 34 |
+| 30d | 2026-11-26 | 1 | 0 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-27 | 1 | 0 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-27 | 1 | 0 | 0 | 0 | 0 | 2 |
+| last180d | 2026-06-29 | 1 | 3 | 0 | 1 | 0 | 8 |
+| 360d | 2025-12-31 | 2 | 7 | 0 | 12 | 0 | 14 |
+| last720d | 2025-01-05 | 8 | 7 | 0 | 15 | 0 | 34 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for whatsapp-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:09:26Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:51:57Z._
