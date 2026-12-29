@@ -14,11 +14,11 @@ x install whatsapp-cli
 
 ## Code insight
 
-Total: **3,532** lines of code across **27** files in the top 5 languages.
+Total: **3,551** lines of code across **28** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,943 | 158 | 450 | 20 |
+| Go | 2,962 | 159 | 454 | 21 |
 | JavaScript | 210 | 14 | 26 | 2 |
 | Css | 208 | 2 | 21 | 2 |
 | Html | 121 | 0 | 5 | 1 |
@@ -32,8 +32,8 @@ Total: **3,532** lines of code across **27** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.3.4` (2026-12-23)
-- **Last commit**: 2026-12-23
+- **Latest**: `v1.3.5` (2026-12-28)
+- **Last commit**: 2026-12-28
 - **Assets in release**: 18
 
 ## Popularity
@@ -42,41 +42,41 @@ Total: **3,532** lines of code across **27** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 7 · **Open PRs**: 0 · **Closed issues**: 15 · **Open issues**: 0 · **Commits**: 34
+- **Releases**: 9 · **Merged PRs**: 7 · **Open PRs**: 0 · **Closed issues**: 15 · **Open issues**: 0 · **Commits**: 35
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 0 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-29 | 1 | 0 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-29 | 1 | 0 | 0 | 0 | 0 | 2 |
-| last180d | 2026-07-01 | 1 | 3 | 0 | 1 | 0 | 8 |
-| 360d | 2026-01-02 | 2 | 7 | 0 | 12 | 0 | 14 |
-| last720d | 2025-01-07 | 8 | 7 | 0 | 15 | 0 | 34 |
+| 30d | 2026-11-29 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-02 | 2 | 3 | 0 | 1 | 0 | 0 |
+| 360d | 2026-01-03 | 3 | 7 | 0 | 12 | 0 | 0 |
+| last720d | 2025-01-08 | 9 | 7 | 0 | 15 | 0 | 35 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/checksums.txt) | 492 B | `other` |
-| [checksums.txt.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/checksums.txt.pem) | 3.2 KiB | `other` |
-| [checksums.txt.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/checksums.txt.sig) | 96 B | `other` |
-| [whatsapp-cli-darwin-amd64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-darwin-amd64.tar.gz) | 12.5 MiB | `native/darwin/x64` |
-| [whatsapp-cli-darwin-amd64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-darwin-amd64.tar.gz.pem) | 3.2 KiB | `native/darwin/x64` |
-| [whatsapp-cli-darwin-amd64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-darwin-amd64.tar.gz.sig) | 96 B | `native/darwin/x64` |
-| [whatsapp-cli-darwin-arm64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-darwin-arm64.tar.gz) | 11.6 MiB | `native/darwin/arm64` |
-| [whatsapp-cli-darwin-arm64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-darwin-arm64.tar.gz.pem) | 3.2 KiB | `native/darwin/arm64` |
-| [whatsapp-cli-darwin-arm64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-darwin-arm64.tar.gz.sig) | 96 B | `native/darwin/arm64` |
-| [whatsapp-cli-linux-amd64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-linux-amd64.tar.gz) | 11.5 MiB | `native/linux/x64` |
-| [whatsapp-cli-linux-amd64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-linux-amd64.tar.gz.pem) | 3.2 KiB | `native/linux/x64` |
-| [whatsapp-cli-linux-amd64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-linux-amd64.tar.gz.sig) | 96 B | `native/linux/x64` |
-| [whatsapp-cli-linux-arm64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-linux-arm64.tar.gz) | 10.8 MiB | `native/linux/arm64` |
-| [whatsapp-cli-linux-arm64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-linux-arm64.tar.gz.pem) | 3.2 KiB | `native/linux/arm64` |
-| [whatsapp-cli-linux-arm64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-linux-arm64.tar.gz.sig) | 96 B | `native/linux/arm64` |
-| [whatsapp-cli-windows-amd64.zip](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-windows-amd64.zip) | 36.2 MiB | `native/win/x64` |
-| [whatsapp-cli-windows-amd64.zip.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-windows-amd64.zip.pem) | 3.2 KiB | `native/win/x64` |
-| [whatsapp-cli-windows-amd64.zip.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.4/whatsapp-cli-windows-amd64.zip.sig) | 96 B | `native/win/x64` |
+| [checksums.txt](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/checksums.txt) | 492 B | `other` |
+| [checksums.txt.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/checksums.txt.pem) | 3.2 KiB | `other` |
+| [checksums.txt.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/checksums.txt.sig) | 96 B | `other` |
+| [whatsapp-cli-darwin-amd64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/whatsapp-cli-darwin-amd64.tar.gz) | 12.8 MiB | `native/darwin/x64` |
+| [whatsapp-cli-darwin-amd64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/whatsapp-cli-darwin-amd64.tar.gz.pem) | 3.2 KiB | `native/darwin/x64` |
+| [whatsapp-cli-darwin-amd64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/whatsapp-cli-darwin-amd64.tar.gz.sig) | 96 B | `native/darwin/x64` |
+| [whatsapp-cli-darwin-arm64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/whatsapp-cli-darwin-arm64.tar.gz) | 11.9 MiB | `native/darwin/arm64` |
+| [whatsapp-cli-darwin-arm64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/whatsapp-cli-darwin-arm64.tar.gz.pem) | 3.2 KiB | `native/darwin/arm64` |
+| [whatsapp-cli-darwin-arm64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/whatsapp-cli-darwin-arm64.tar.gz.sig) | 96 B | `native/darwin/arm64` |
+| [whatsapp-cli-linux-amd64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/whatsapp-cli-linux-amd64.tar.gz) | 11.9 MiB | `native/linux/x64` |
+| [whatsapp-cli-linux-amd64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/whatsapp-cli-linux-amd64.tar.gz.pem) | 3.2 KiB | `native/linux/x64` |
+| [whatsapp-cli-linux-amd64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/whatsapp-cli-linux-amd64.tar.gz.sig) | 96 B | `native/linux/x64` |
+| [whatsapp-cli-linux-arm64.tar.gz](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/whatsapp-cli-linux-arm64.tar.gz) | 11.1 MiB | `native/linux/arm64` |
+| [whatsapp-cli-linux-arm64.tar.gz.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/whatsapp-cli-linux-arm64.tar.gz.pem) | 3.2 KiB | `native/linux/arm64` |
+| [whatsapp-cli-linux-arm64.tar.gz.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/whatsapp-cli-linux-arm64.tar.gz.sig) | 96 B | `native/linux/arm64` |
+| [whatsapp-cli-windows-amd64.zip](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/whatsapp-cli-windows-amd64.zip) | 37.3 MiB | `native/win/x64` |
+| [whatsapp-cli-windows-amd64.zip.pem](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/whatsapp-cli-windows-amd64.zip.pem) | 3.2 KiB | `native/win/x64` |
+| [whatsapp-cli-windows-amd64.zip.sig](https://github.com/vicentereig/whatsapp-cli/releases/download/v1.3.5/whatsapp-cli-windows-amd64.zip.sig) | 96 B | `native/win/x64` |
 
 ## Improve this data
 
@@ -87,4 +87,4 @@ Install metadata for whatsapp-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:45:47Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:10:33Z._
